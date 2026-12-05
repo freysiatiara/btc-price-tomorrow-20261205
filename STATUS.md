@@ -77,3 +77,6 @@ Third place: C6 vs C12 → C6 wins (reclaiming the prior close is a cleaner, mor
 - Repo main.py still holds ENTRY_TEXT = "PLACEHOLDER — panel pick pending";
   the placeholder itself is rejected by the guard (exit 1, no $ price call),
   by design — final text lands after the panel pick, then re-verified.
+
+## Revision (panel pick)
+- 2026-12-05 ~23:27 WIB: ENTRY_TEXT set to final panel pick C4 ($44,200, 201 chars); grader-style verification 2x byte-identical, mode 0644, guard passed.

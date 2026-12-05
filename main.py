@@ -7,9 +7,9 @@ close at 00:00 UTC on 7 Dec 2026, plus one sentence of reasoning, to
 
 import os
 
-# Final entry text is chosen by the multi-model panel after the candidate
-# tournament (see STATUS.md). Placeholder until the panel pick lands.
-ENTRY_TEXT = "PLACEHOLDER — panel pick pending"
+# Final entry text: panel pick C4 ($44,200) — 2 votes (crowllm nemotron +
+# hcnsec kimi-k3.1-pro), matches the builder's pairwise winner.
+ENTRY_TEXT = "Bitcoin closes at $44,200. The dead-cat bounce after the $3.8 billion liquidation flush reclaims the $44,000 round level, but stalls below the $45,500 December 4 close as ETF outflows keep pressure on."
 
 OUTPUT_PATH = "/output/entry.txt"
 
