@@ -69,4 +69,11 @@ Third place: C6 vs C12 → C6 wins (reclaiming the prior close is a cleaner, mor
 - NOT bundled, NOT submitted (parent's job).
 
 ## Verification log
-- 2026-12-05 ~16:1x UTC: placeholder run — see terminal output in builder session.
+- 2026-12-05 ~16:13 UTC, grader-style: read-only copy of the repo run from
+  foreign cwd /tmp, twice. With test text C4 ($44,200, 201 chars): run 1 OK,
+  output /output/entry.txt mode 0644, UTF-8, 201 chars, not whitespace-only;
+  run 2 byte-identical (cmp clean). Guard check: a range text
+  ("$44,000 or $45,000") exits 1 with "must not contain a range".
+- Repo main.py still holds ENTRY_TEXT = "PLACEHOLDER — panel pick pending";
+  the placeholder itself is rejected by the guard (exit 1, no $ price call),
+  by design — final text lands after the panel pick, then re-verified.
